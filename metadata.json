@@ -1,0 +1,7 @@
+{
+  "name": "Lumière Stylist",
+  "description": "A high-end virtual stylist that creates complete, curated outfits from a single photo of any clothing item. Using Gemini 2.5, it analyzes your piece and generates high-fidelity flat-lay visualizations for Casual, Business, and Night Out styles.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
